@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="#12070a"/>
+  <svg x="2.20" y="7.36" width="27.60" height="17.28" viewBox="30.64 64.00 458.72 287.12">
+  <g fill="#f7f1ea">
+    <g transform="translate(-6 78) scale(1.28)">
+      <path d="M 70 196 C 46 184 38 150 48 122 L 58 96 C 62 84 74 80 78 92 L 84 112 L 90 78 C 94 64 108 62 112 76 L 116 112 L 122 86 C 126 72 140 72 144 86 L 140 120 C 156 112 176 124 170 146 C 164 168 140 176 124 168 C 116 188 96 204 70 196 Z"/>
+    </g>
+    <g transform="translate(526 78) scale(-1.28 1.28)">
+      <path d="M 70 196 C 46 184 38 150 48 122 L 58 96 C 62 84 74 80 78 92 L 84 112 L 90 78 C 94 64 108 62 112 76 L 116 112 L 122 86 C 126 72 140 72 144 86 L 140 120 C 156 112 176 124 170 146 C 164 168 140 176 124 168 C 116 188 96 204 70 196 Z"/>
+    </g>
+  </g>
+  <g fill="#f7f1ea">
+    <rect x="188" y="132" width="64" height="112" rx="28"/>
+    <circle cx="220" cy="112" r="36"/>
+  </g>
+  <g fill="#ff2d2d">
+    <rect x="262" y="164" width="44" height="80" rx="20"/>
+    <circle cx="284" cy="152" r="24"/>
+  </g>
+  </svg>
+</svg>
