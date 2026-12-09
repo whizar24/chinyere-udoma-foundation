@@ -96,3 +96,30 @@ if (form) {
     });
   }
 }
+
+const motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (motionOk && !document.body.classList.contains("home") && "IntersectionObserver" in window) {
+  const revealTargets = document.querySelectorAll(
+    ".page-hero, .section, .split, .program, .chapter, .contact-layout, .sticky-intro"
+  );
+  let stagger = 0;
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        if (stagger < 3) {
+          entry.target.style.animationDelay = `${stagger * 0.08}s`;
+          stagger += 1;
+        }
+        entry.target.classList.add("is-in");
+        revealObserver.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.16, rootMargin: "0px 0px -6% 0px" }
+  );
+  revealTargets.forEach((target) => {
+    target.classList.add("reveal");
+    revealObserver.observe(target);
+  });
+}
