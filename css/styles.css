@@ -802,6 +802,96 @@ body.home .site-header {
   padding-bottom: 4.5rem;
 }
 
+.work-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  max-width: none;
+  min-height: 26rem;
+  padding: 0;
+  overflow: hidden;
+  background: #12070a;
+}
+
+.work-hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 10% 82%;
+}
+
+.work-hero-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, #12070a 0%, rgba(18, 7, 10, 0.55) 16%, transparent 40%),
+    linear-gradient(
+      to right,
+      #12070a 0%,
+      #12070a 30%,
+      rgba(18, 7, 10, 0.78) 46%,
+      rgba(18, 7, 10, 0.22) 64%,
+      rgba(18, 7, 10, 0) 78%
+    );
+  pointer-events: none;
+}
+
+.work-hero-copy {
+  position: relative;
+  padding-top: 4.2rem;
+  padding-bottom: 2.6rem;
+}
+
+.work-hero-copy .lede {
+  max-width: 34rem;
+}
+
+.program-still {
+  position: relative;
+  height: 9.5rem;
+  margin: 0 0 1.15rem;
+  overflow: hidden;
+  background: #12070a;
+}
+
+.program-still img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.program-still::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(18, 7, 10, 0) 18%,
+    rgba(18, 7, 10, 0.35) 52%,
+    #12070a 100%
+  );
+}
+
+.program-still-widows img {
+  object-position: 4% 90%;
+}
+
+.program-still-children img {
+  object-position: 20% 70%;
+  transform: scale(2.15);
+  transform-origin: 22% 62%;
+}
+
+.program-still-relief img {
+  object-position: 100% 72%;
+  transform: scale(1.85);
+  transform-origin: 100% 64%;
+}
+
 .sticky-intro {
   position: sticky;
   top: 6.4rem;
@@ -1217,6 +1307,40 @@ textarea.is-invalid {
   .about-hero-copy {
     padding-top: 2rem;
     padding-bottom: 2.2rem;
+  }
+
+  .work-hero {
+    display: block;
+    min-height: 0;
+    padding: 0;
+  }
+
+  .work-hero-photo {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    height: 13.5rem;
+    object-position: 12% 86%;
+  }
+
+  .work-hero-shade {
+    background: linear-gradient(
+      to bottom,
+      rgba(18, 7, 10, 0.12) 0%,
+      rgba(18, 7, 10, 0.12) 7.5rem,
+      #12070a 13.5rem,
+      #12070a 100%
+    );
+  }
+
+  .work-hero-copy {
+    padding-top: 0.2rem;
+    padding-bottom: 1.6rem;
+  }
+
+  .program-still {
+    height: 8rem;
   }
 
   .legal {
