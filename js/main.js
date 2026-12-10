@@ -101,7 +101,7 @@ const motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 if (motionOk && !document.body.classList.contains("home") && "IntersectionObserver" in window) {
   const revealTargets = document.querySelectorAll(
-    ".page-hero, .section, .split, .program, .chapter, .contact-layout, .sticky-intro"
+    ".page-hero:not(.work-hero), .section, .split, .chapter, .contact-layout, .sticky-intro"
   );
   let stagger = 0;
   const revealObserver = new IntersectionObserver(
