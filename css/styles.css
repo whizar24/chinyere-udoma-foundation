@@ -897,9 +897,9 @@ body.home .site-header {
 }
 
 .program-still-children img {
-  object-position: 14% 84%;
-  transform: scale(2.4);
-  transform-origin: 16% 78%;
+  object-position: center 28%;
+  transform: none;
+  filter: brightness(1.02) contrast(1.04);
 }
 
 .program-still-relief img {
