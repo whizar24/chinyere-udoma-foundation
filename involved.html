@@ -49,27 +49,26 @@
           <p class="eyebrow">01 — Give</p>
           <h2>A gift with a named use.</h2>
           <p>There is no card checkout on this site, and no public bank number. That is deliberate. Account details are shared with a donor directly, after the foundation confirms what the gift will cover.</p>
-          <div class="actions">
-            <a class="button button-solid" href="contact.html">Write as a donor</a>
-          </div>
         </div>
-        <div class="gifts">
-          <article class="gift">
-            <h3>Household</h3>
-            <p>Food and essentials for a widow’s home.</p>
-          </article>
-          <article class="gift">
-            <h3>School</h3>
-            <p>Fees, uniform, and books for a child for an agreed term.</p>
-          </article>
-          <article class="gift">
-            <h3>Stability</h3>
-            <p>Help with rent, or a small set of tools so a household can earn again.</p>
-          </article>
-          <article class="gift">
-            <h3>Where the need is</h3>
-            <p>An unrestricted gift, used for the most immediate confirmed request.</p>
-          </article>
+        <div>
+          <div class="gifts">
+            <button class="gift choice" type="button" data-kind="gift" data-choice="Household" aria-pressed="false">
+              <h3>Household</h3>
+              <p>Food and essentials for a widow’s home.</p>
+            </button>
+            <button class="gift choice" type="button" data-kind="gift" data-choice="School" aria-pressed="false">
+              <h3>School</h3>
+              <p>Fees, uniform, and books for a child for an agreed term.</p>
+            </button>
+            <button class="gift choice" type="button" data-kind="gift" data-choice="Stability" aria-pressed="false">
+              <h3>Stability</h3>
+              <p>Help with rent, or a small set of tools so a household can earn again.</p>
+            </button>
+            <button class="gift choice" type="button" data-kind="gift" data-choice="Where the need is" aria-pressed="false">
+              <h3>Where the need is</h3>
+              <p>An unrestricted gift, used for the most immediate confirmed request.</p>
+            </button>
+          </div>
         </div>
       </section>
 
@@ -78,23 +77,26 @@
           <p class="eyebrow">02 — Volunteer</p>
           <h2>Time, with a clear task.</h2>
           <p>Visits to households are arranged by the foundation. No one should call on a family in the foundation’s name unless the foundation has asked them to, and has said who will go.</p>
-          <div class="actions">
-            <a class="button button-solid" href="contact.html?as=volunteer">Join</a>
-          </div>
         </div>
-        <div class="roles">
-          <article class="role">
-            <h3>Household follow-up</h3>
-            <p>Return visits after a gift, to record what changed and what is still needed.</p>
-          </article>
-          <article class="role">
-            <h3>School checks</h3>
-            <p>Confirming attendance and that fees paid by the foundation reached the school.</p>
-          </article>
-          <article class="role">
-            <h3>Professional help</h3>
-            <p>Bookkeeping, legal advice on registration, translation, and logistics for a distribution.</p>
-          </article>
+        <div>
+          <div class="roles">
+            <button class="role choice" type="button" data-kind="time" data-choice="Household follow-up" aria-pressed="false">
+              <h3>Household follow-up</h3>
+              <p>Return visits after a gift, to record what changed and what is still needed.</p>
+            </button>
+            <button class="role choice" type="button" data-kind="time" data-choice="School checks" aria-pressed="false">
+              <h3>School checks</h3>
+              <p>Confirming attendance and that fees paid by the foundation reached the school.</p>
+            </button>
+            <button class="role choice" type="button" data-kind="time" data-choice="Professional help" aria-pressed="false">
+              <h3>Professional help</h3>
+              <p>Bookkeeping, legal advice on registration, translation, and logistics for a distribution.</p>
+            </button>
+            <button class="role choice" type="button" data-kind="time" data-choice="Where the need is" aria-pressed="false">
+              <h3>Where the need is</h3>
+              <p>Time that fits none of the three tasks. The foundation decides where it is used.</p>
+            </button>
+          </div>
         </div>
       </section>
 
@@ -102,26 +104,72 @@
         <div>
           <p class="eyebrow">03 — Partner</p>
           <h2>Organisations that can extend the reach.</h2>
-          <p>Companies, clinics, women’s associations, and churches can partner on delivery. A partnership does not merge the foundation into that organisation, a church, or a studio.</p>
-          <div class="actions">
-            <a class="button button-line" href="contact.html">Propose a partnership</a>
+          <p>Companies, clinics, women’s associations, and churches can partner on delivery.</p>
+          <p class="choice-bound">A partnership does not merge the foundation into that organisation, a church, or a studio.</p>
+        </div>
+        <div>
+          <div class="roles">
+            <button class="role choice" type="button" data-kind="partner" data-choice="A local introducer" aria-pressed="false">
+              <h3>A local introducer</h3>
+              <p>A trusted group that can present a household and then step back while the foundation confirms the need.</p>
+            </button>
+            <button class="role choice" type="button" data-kind="partner" data-choice="A specialist" aria-pressed="false">
+              <h3>A specialist</h3>
+              <p>A clinic, school, or cooperative that can receive a payment for a named household.</p>
+            </button>
+            <button class="role choice" type="button" data-kind="partner" data-choice="A funder" aria-pressed="false">
+              <h3>A funder</h3>
+              <p>A company or family trust that wants its grant tied to one of the three areas of care.</p>
+            </button>
           </div>
         </div>
-        <div class="roles">
-          <article class="role">
-            <h3>A local introducer</h3>
-            <p>A trusted group that can present a household and then step back while the foundation confirms the need.</p>
-          </article>
-          <article class="role">
-            <h3>A specialist</h3>
-            <p>A clinic, school, or cooperative that can receive a payment for a named household.</p>
-          </article>
-          <article class="role">
-            <h3>A funder</h3>
-            <p>A company or family trust that wants its grant tied to one of the three areas of care.</p>
-          </article>
-        </div>
       </section>
+
+      <form class="choice-form" data-choice-form hidden>
+        <p class="eyebrow" data-choice-kicker>Give</p>
+        <h2 tabindex="-1" data-choice-title>Household</h2>
+        <p data-choice-lead></p>
+        <label>
+          Name
+          <input name="name" type="text" autocomplete="name" data-required>
+          <span class="field-error"></span>
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" autocomplete="email" data-required>
+          <span class="field-error"></span>
+        </label>
+        <label data-field="phone">
+          <span data-phone-label>Phone <span class="optional">(optional)</span></span>
+          <input name="phone" type="tel" autocomplete="tel">
+          <span class="field-error"></span>
+        </label>
+        <label data-field="where" hidden>
+          Where you are
+          <input name="where" type="text" autocomplete="address-level2">
+          <span class="field-error"></span>
+        </label>
+        <label data-field="organisation" hidden>
+          Organisation
+          <input name="organisation" type="text" autocomplete="organization">
+          <span class="field-error"></span>
+        </label>
+        <label data-field="note">
+          Note
+          <textarea name="note" placeholder="Anything you want the foundation to know."></textarea>
+          <span class="field-error"></span>
+        </label>
+        <p class="choice-quiet">Nothing is sent from this page. Preparing the message lets you copy it.</p>
+        <button class="button button-solid" type="submit">Prepare message</button>
+        <div class="composed" data-choice-composed>
+          <p class="eyebrow">Ready to copy</p>
+          <p>Nothing has been transmitted from this page. Copy the message, or open it in your email app once the foundation address is set.</p>
+          <pre data-choice-body></pre>
+          <div class="actions">
+            <button class="button button-line" type="button" data-choice-copy>Copy message</button>
+          </div>
+        </div>
+      </form>
     </div>
   </main>
 
