@@ -162,7 +162,7 @@ p {
 }
 
 .header-bar {
-  min-height: 5rem;
+  min-height: 6.1rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -184,7 +184,7 @@ p {
 }
 
 .brand-mark {
-  height: 3.05rem;
+  height: 5.15rem;
   width: auto;
   display: block;
   flex: none;
@@ -226,7 +226,7 @@ p {
 }
 
 .footer-brand .brand-mark {
-  height: 1.85rem;
+  height: 7.4rem;
 }
 
 .footer-brand .brand-name {
@@ -910,7 +910,7 @@ body.home .site-header {
 
 .sticky-intro {
   position: sticky;
-  top: 6.4rem;
+  top: 7.2rem;
 }
 
 .program + .program {
@@ -1256,7 +1256,7 @@ textarea.is-invalid {
   }
 
   .brand-mark {
-    height: 2.55rem;
+    height: 4.2rem;
   }
 
   .brand-name {
@@ -1270,7 +1270,7 @@ textarea.is-invalid {
   }
 
   .footer-brand .brand-mark {
-    height: 1.65rem;
+    height: 5.6rem;
   }
 
   .footer-brand .brand-name {
